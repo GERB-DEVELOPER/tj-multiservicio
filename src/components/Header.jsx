@@ -19,7 +19,7 @@ export default function Header() {
       <div className="w-full px-6 md:px-16 py-3 flex items-center justify-between">
         <NavLink to="/" onClick={() => setAbierto(false)}>
           <Imagen
-            src="/img/logo.png"
+            src="img/logo.png"
             alt="TJ Multiservicio"
             className="h-20 md:h-35 w-auto"
           />

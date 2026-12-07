@@ -6,7 +6,7 @@ export const servicios = [
     icono: Droplets,
     titulo: "Impermeabilización",
     texto: "Tejados, canalones y terrazas sin filtraciones.",
-    foto: "/img/terraza-despues.jpeg",
+    foto: "img/terraza-despues.jpeg",
     trabajos: ["Tejados", "Canalones", "Terrazas", "Uralita y fibrocemento"],
     faqs: [
       {
@@ -28,7 +28,7 @@ export const servicios = [
     icono: House,
     titulo: "Tejados y cubiertas",
     texto: "Limpieza, reparación y mantenimiento.",
-    foto: "/img/portada.jpeg",
+    foto: "img/portada.jpeg",
     trabajos: [
       "Limpieza de tejados",
       "Cambio de tejas rotas",
@@ -51,7 +51,7 @@ export const servicios = [
     icono: Hammer,
     titulo: "Reformas integrales",
     texto: "Renovamos tu vivienda de arriba a abajo.",
-    foto: "/img/reformas.jpeg",
+    foto: "img/reformas.jpeg",
     trabajos: [
       "Albañilería",
       "Baños y cocinas",
@@ -71,7 +71,7 @@ export const servicios = [
     icono: PaintRoller,
     titulo: "Pintura interior y exterior",
     texto: "Paredes, techos y fachadas con acabados cuidados.",
-    foto: "/img/pintura.jpeg",
+    foto: "img/pintura.jpeg",
     trabajos: [
       "Paredes y techos",
       "Fachadas",
@@ -92,7 +92,7 @@ export const servicios = [
     icono: Truck,
     titulo: "Vaciados",
     texto: "Pisos, casas y locales listos para usar.",
-    foto: "/img/vaciados.jpeg",
+    foto: "img/vaciados.jpeg",
     trabajos: ["Pisos", "Casas", "Locales", "Trasteros"],
     faqs: [
       {

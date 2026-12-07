@@ -19,7 +19,7 @@ export default function Footer() {
           <div>
             <div className="bg-white rounded-2xl p-4 inline-block">
               <Imagen
-                src="/img/logo.png"
+                src="img/logo.png"
                 alt="TJ Multiservicio"
                 className="h-32 w-auto"
               />

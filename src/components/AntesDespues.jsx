@@ -6,18 +6,18 @@ const Imagen = "img";
 const trabajos = [
   {
     titulo: "Canalón impermeabilizado",
-    antes: "/img/canalon-antes.jpeg",
-    despues: "/img/canalon-despues.jpeg",
+    antes: "img/canalon-antes.jpeg",
+    despues: "img/canalon-despues.jpeg",
   },
   {
     titulo: "Terraza impermeabilizada",
-    antes: "/img/terraza-antes.jpeg",
-    despues: "/img/terraza-despues.jpeg",
+    antes: "img/terraza-antes.jpeg",
+    despues: "img/terraza-despues.jpeg",
   },
   {
     titulo: "Unión de tejado sellada",
-    antes: "/img/tejado-antes.jpeg",
-    despues: "/img/tejado-despues.jpeg",
+    antes: "img/tejado-antes.jpeg",
+    despues: "img/tejado-despues.jpeg",
   },
 ];
 

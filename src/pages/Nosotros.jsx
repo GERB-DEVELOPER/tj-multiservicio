@@ -9,7 +9,7 @@ export default function Nosotros() {
     <>
       <section
         className="relative w-full min-h-[calc(100vh-7rem)] px-6 md:px-16 py-16 flex items-center bg-cover bg-center text-white"
-        style={{ backgroundImage: "url('/img/terraza-despues.jpeg')" }}
+        style={{ backgroundImage: "url('img/terraza-despues.jpeg')" }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-blue-950/90 via-blue-950/60 to-blue-950/30"></div>
 

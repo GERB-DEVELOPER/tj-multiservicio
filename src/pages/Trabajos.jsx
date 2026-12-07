@@ -98,7 +98,7 @@ export default function Trabajos() {
           {[1, 2, 3, 4, 5, 6].map((n) => (
             <Clip
               key={n}
-              src={`/videos/video${n}.mp4`}
+              src={`videos/video${n}.mp4`}
               controls
               className="w-full h-96 rounded-xl bg-black object-cover shadow-md"
             />

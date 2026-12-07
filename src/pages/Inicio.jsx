@@ -10,11 +10,11 @@ export default function Inicio() {
     <>
       <section
         className="relative min-h-[calc(94vh-7rem)] flex items-center bg-cover bg-[center_25%]"
-        style={{ backgroundImage: "url('/img/portada.jpeg')" }}
+        style={{ backgroundImage: "url('img/portada.jpeg')" }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-blue-950/90 via-blue-950/50 to-transparent"></div>
 
-        <div className="relative w-full px-6 md:px-16 text-white -mt-110">
+        <div className="relative w-full px-6 md:px-16 text-white -mt-70">
           <div className="max-w-2xl bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-8 md:p-10 shadow-2xl">
             <h1 className="text-4xl md:text-6xl font-extrabold">
               Damos nueva vida a tus espacios
