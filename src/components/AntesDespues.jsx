@@ -41,7 +41,7 @@ export default function AntesDespues() {
             <Imagen
               src={t.antes}
               alt="Antes"
-              className="w-full h-[40rem] object-cover rounded-xl"
+              className="w-full h-[30rem] object-cover rounded-xl"
             />
             <span className="absolute top-4 left-4 bg-gray-800 px-4 py-1 rounded-full font-bold uppercase">
               Antes
@@ -51,7 +51,7 @@ export default function AntesDespues() {
             <Imagen
               src={t.despues}
               alt="Después"
-              className="w-full h-[40rem] object-cover rounded-xl"
+              className="w-full h-[30rem] object-cover rounded-xl"
             />
             <span className="absolute top-4 left-4 bg-orange-500 px-4 py-1 rounded-full font-bold uppercase">
               Después
