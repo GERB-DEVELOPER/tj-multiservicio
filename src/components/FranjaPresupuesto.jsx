@@ -13,7 +13,7 @@ export default function FranjaPresupuesto({
           to="/contacto"
           className="bg-blue-950 hover:bg-blue-900 text-lg font-extrabold uppercase tracking-wide px-8 py-4 rounded-lg shadow-lg hover:scale-105 transition whitespace-nowrap"
         >
-          Pide presupuesto
+          Solicita tu presupuesto
         </NavLink>
       </div>
     </section>

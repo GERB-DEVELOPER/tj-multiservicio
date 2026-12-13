@@ -6,6 +6,39 @@ import FranjaPresupuesto from "../components/FranjaPresupuesto.jsx";
 
 const Imagen = "img";
 const Clip = "vid" + "eo";
+const videos = [
+  {
+    archivo: "video1.mp4",
+    titulo: "Limpieza de fachada",
+    texto: "Limpieza a presión de muro exterior antes de impermeabilizar.",
+  },
+  {
+    archivo: "video2.mp4",
+    titulo: "Tratamiento de pared",
+    texto: "Preparación y limpieza de pared con hidrolimpiadora.",
+  },
+  {
+    archivo: "video3.mp4",
+    titulo: "Tejado terminado",
+    
+    texto: "Resultado final del tejado con tejas limpias y revisadas.",
+  },
+  {
+    archivo: "video4.mp4",
+    titulo: "Limpieza de tejado",
+    texto: "Eliminación de musgo y suciedad acumulada en las tejas.",
+  },
+  {
+    archivo: "video5.mp4",
+    titulo: "Revisión de tejado",
+    texto: "Revisión completa del tejado y sus canalones.",
+  },
+  {
+    archivo: "video6.mp4",
+    titulo: "Cambio de tejas",
+    texto: "Sustitución de tejas rotas para evitar goteras.",
+  },
+];
 
 export default function Trabajos() {
   const [filtro, setFiltro] = useState("todos");
@@ -62,7 +95,7 @@ export default function Trabajos() {
                   <Imagen
                     src={t.antes}
                     alt="Antes"
-                    className="w-full h-[32rem] object-cover"
+                    className="w-full h-64 md:h-96 lg:h-[32rem] object-cover"
                   />
                   <span className="absolute top-3 left-3 bg-gray-800 text-white text-sm px-3 py-1 rounded-full font-bold uppercase">
                     Antes
@@ -72,7 +105,7 @@ export default function Trabajos() {
                   <Imagen
                     src={t.despues}
                     alt="Después"
-                    className="w-full h-[32rem] object-cover"
+                    className="w-full h-64 md:h-96 lg:h-[32rem] object-cover"
                   />
                   <span className="absolute top-3 left-3 bg-orange-500 text-white text-sm px-3 py-1 rounded-full font-bold uppercase">
                     Después
@@ -95,13 +128,21 @@ export default function Trabajos() {
           Videos
         </h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {[1, 2, 3, 4, 5, 6].map((n) => (
-            <Clip
-              key={n}
-              src={`videos/video${n}.mp4`}
-              controls
-              className="w-full h-96 rounded-xl bg-black object-cover shadow-md"
-            />
+          {videos.map((v) => (
+            <div
+              key={v.archivo}
+              className="bg-gray-50 rounded-xl shadow-md overflow-hidden"
+            >
+              <Clip
+                src={`videos/${v.archivo}`}
+                controls
+                className="w-full h-96 bg-black object-cover"
+              />
+              <div className="p-4">
+                <h3 className="text-xl font-bold text-blue-950">{v.titulo}</h3>
+                <p className="mt-1 text-gray-600">{v.texto}</p>
+              </div>
+            </div>
           ))}
         </div>
       </section>

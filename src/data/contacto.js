@@ -1,5 +1,5 @@
 export const contacto = {
-  telefono: "691 311 148",
+  telefono: "+34 691 311 148",
   telefonoLink: "tel:+34691311148",
   whatsapp: "https://wa.me/34691311148",
   correo: "alvarish_29@hotmail.com",

@@ -7,7 +7,7 @@ const Lista = "select";
 const TextoLargo = "textarea";
 const Mapa = "ifr" + "ame";
 
-const destino = "https://formspree.io/f/TU_CODIGO";
+//const destino = "https://formspree.io/f/TU_CODIGO";
 const estilo =
   "w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:border-orange-500";
 const tarjetas = [
@@ -76,8 +76,15 @@ export default function Contacto() {
 
         <div className="mt-12 grid gap-10 lg:grid-cols-3">
           <Formulario
-            action={destino}
-            method="POST"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const d = new FormData(e.target);
+              const texto = `Hola, soy ${d.get("nombre")}. Teléfono: ${d.get("telefono")}. Servicio: ${d.get("servicio")}. Mensaje: ${d.get("mensaje")}`;
+              window.open(
+                contacto.whatsapp + "?text=" + encodeURIComponent(texto),
+                "_blank",
+              );
+            }}
             className="lg:col-span-2 bg-white rounded-xl shadow-md p-8 space-y-5"
           >
             <h2 className="text-2xl font-extrabold text-blue-950">

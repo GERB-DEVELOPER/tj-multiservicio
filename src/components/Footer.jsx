@@ -113,17 +113,18 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-
         {/* 3. Mapa */}
-        <div className="lg:col-span-2">
+        <div className="col-span-full lg:col-span-2 w-full">
           <h3 className="text-xl font-bold text-orange-400 mb-4">
             Dónde trabajamos
           </h3>
           <Mapa
             title="Mapa Cangas"
-            src="https://maps.google.com/maps?q=Cangas,%20Pontevedra&t=k&z=12&output=embed"
-            className="w-full h-120 rounded-xl border-0"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56329.56885230765!2d-8.719627356537744!3d42.28347976457508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2f6102c998cc65%3A0x599f363c2ec4e542!2sCangas%2C%20Pontevedra%2C%20Espa%C3%B1a!5e1!3m2!1ses!2spe!4v1797114739942!5m2!1ses!2spe"
+            className="block w-full h-72 lg:h-120 rounded-xl border-0"
+            allowFullScreen
             loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
       </div>

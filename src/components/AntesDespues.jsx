@@ -6,16 +6,22 @@ const Imagen = "img";
 const trabajos = [
   {
     titulo: "Canalón impermeabilizado",
+    texto:
+      "Limpiamos el canalón y aplicamos una capa impermeable para acabar con las filtraciones.",
     antes: "img/canalon-antes.jpeg",
     despues: "img/canalon-despues.jpeg",
   },
   {
     titulo: "Terraza impermeabilizada",
+    texto:
+      "Sellamos la terraza con membrana impermeable para evitar humedades en la vivienda.",
     antes: "img/terraza-antes.jpeg",
     despues: "img/terraza-despues.jpeg",
   },
   {
     titulo: "Unión de tejado sellada",
+    texto:
+      "Reparamos y sellamos la unión entre el tejado y la pared para frenar las goteras.",
     antes: "img/tejado-antes.jpeg",
     despues: "img/tejado-despues.jpeg",
   },
@@ -33,7 +39,12 @@ export default function AntesDespues() {
   return (
     <section className="w-full px-6 md:px-16 py-20 bg-blue-950 text-white">
       <h2 className="text-4xl font-extrabold text-center">Antes y después</h2>
-      <p className="mt-3 text-center text-blue-200 text-lg">{t.titulo}</p>
+      <h3 className="mt-4 text-center text-2xl md:text-3xl font-bold text-orange-400">
+        {t.titulo}
+      </h3>
+      <p className="mt-2 text-center text-blue-100 text-lg max-w-2xl mx-auto">
+        {t.texto}
+      </p>
 
       <div className="mt-10 relative">
         <div className="grid md:grid-cols-2 gap-4">
@@ -41,7 +52,7 @@ export default function AntesDespues() {
             <Imagen
               src={t.antes}
               alt="Antes"
-              className="w-full h-[30rem] object-cover rounded-xl"
+              className="w-full h-64 md:h-[30rem] object-cover rounded-xl"
             />
             <span className="absolute top-4 left-4 bg-gray-800 px-4 py-1 rounded-full font-bold uppercase">
               Antes
@@ -51,7 +62,7 @@ export default function AntesDespues() {
             <Imagen
               src={t.despues}
               alt="Después"
-              className="w-full h-[30rem] object-cover rounded-xl"
+              className="w-full h-64 md:h-[30rem] object-cover rounded-xl"
             />
             <span className="absolute top-4 left-4 bg-orange-500 px-4 py-1 rounded-full font-bold uppercase">
               Después

@@ -1,10 +1,13 @@
 import { MapPin } from "lucide-react";
+import { useState } from "react";
 import PorQueElegirnos from "../components/PorQueElegirnos.jsx";
 import FranjaPresupuesto from "../components/FranjaPresupuesto.jsx";
 
 const zonas = ["Vigo", "Cangas", "Moaña", "Redondela", "Nigrán", "Baiona"];
+const Mapa = "ifr" + "ame";
 
 export default function Nosotros() {
+  const [lugar, setLugar] = useState("Vigo");
   return (
     <>
       <section
@@ -54,16 +57,33 @@ export default function Nosotros() {
         <h2 className="text-3xl font-extrabold text-blue-950">
           Dónde trabajamos
         </h2>
+
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           {zonas.map((z) => (
-            <span
+            <button
               key={z}
-              className="flex items-center gap-2 bg-white shadow px-5 py-3 rounded-full text-lg font-semibold text-blue-950"
+              onClick={() => setLugar(z)}
+              className={`flex items-center gap-2 shadow px-5 py-3 rounded-full text-lg font-semibold cursor-pointer ${
+                lugar === z
+                  ? "bg-orange-500 text-white"
+                  : "bg-white text-blue-950"
+              }`}
             >
-              <MapPin className="text-orange-500" size={20} /> {z}
-            </span>
+              <MapPin
+                className={lugar === z ? "text-white" : "text-orange-500"}
+                size={20}
+              />{" "}
+              {z}
+            </button>
           ))}
         </div>
+        <Mapa
+          title={`Mapa de ${lugar}`}
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(lugar + ", Pontevedra")}&z=13&output=embed`}
+          className="mt-8 w-full h-[700px] rounded-2xl shadow"
+          loading="lazy"
+        />
+
         <p className="mt-6 text-gray-600">
           Y alrededores. Si no ves tu zona, pregúntanos.
         </p>

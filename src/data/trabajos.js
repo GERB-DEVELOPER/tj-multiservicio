@@ -20,4 +20,25 @@ export const trabajos = [
     antes: "img/tejado-antes.jpeg",
     despues: "img/tejado-despues.jpeg",
   },
+  {
+    servicio: "reformas",
+    titulo: "Reforma integral de vivienda",
+    lugar: "Vigo",
+    antes: "img/reformas-antes.jpg",
+    despues: "img/reformas-despues.jpg",
+  },
+  {
+    servicio: "pintura",
+    titulo: "Pintura de salón",
+    lugar: "Cangas",
+    antes: "img/pintura-antes.jpg",
+    despues: "img/pintura-despues.jpg",
+  },
+  {
+    servicio: "vaciados",
+    titulo: "Vaciado de trastero",
+    lugar: "Vigo",
+    antes: "img/vaciados-antes.jpg",
+    despues: "img/vaciados-despues.jpg",
+  },
 ];

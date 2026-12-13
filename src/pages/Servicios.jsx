@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ClipboardCheck } from "lucide-react";
 import { servicios } from "../data/servicios.js";
 import FranjaPresupuesto from "../components/FranjaPresupuesto.jsx";
 
@@ -24,7 +24,7 @@ export default function Servicios() {
               className="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition"
             >
               <div
-                className="h-200 bg-gray-300 bg-cover bg-center group-hover:scale-105 transition duration-500"
+                className="h-64 md:h-80 lg:h-[32rem] bg-gray-300 bg-cover bg-center group-hover:scale-105 transition duration-500"
                 style={{
                   backgroundImage: `url('${s.foto}')`,
                   backgroundPosition: s.posicion || "center",
@@ -44,6 +44,23 @@ export default function Servicios() {
               </div>
             </NavLink>
           ))}
+
+          <NavLink
+            to="/contacto"
+            className="group flex flex-col justify-center items-center text-center gap-4 p-10 rounded-xl shadow-md bg-orange-500 text-white hover:bg-orange-600 hover:shadow-xl transition min-h-64"
+          >
+            <ClipboardCheck size={56} />
+            <h2 className="text-3xl font-extrabold">
+              ¿Necesitas otro trabajo?
+            </h2>
+            <p className="text-lg text-white/90 max-w-sm">
+              Cuéntanos lo que necesitas y te damos un presupuesto sin
+              compromiso.
+            </p>
+            <span className="mt-2 inline-flex items-center gap-2 bg-white text-orange-600 font-extrabold uppercase px-6 py-3 rounded-lg group-hover:gap-4 transition-all">
+              Pide presupuesto <ArrowRight size={18} />
+            </span>
+          </NavLink>
         </div>
       </section>
 
