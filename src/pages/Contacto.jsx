@@ -1,11 +1,12 @@
 import { Phone, Mail, MessageCircle, MapPin, Clock } from "lucide-react";
 import { servicios } from "../data/servicios.js";
 import { contacto } from "../data/contacto.js";
+import MapaConsentimiento from "../components/MapaConsentimiento.jsx";
 const Formulario = "form";
 const Campo = "input";
 const Lista = "select";
 const TextoLargo = "textarea";
-const Mapa = "ifr" + "ame";
+//const Mapa = "ifr" + "ame";
 
 //const destino = "https://formspree.io/f/TU_CODIGO";
 const estilo =
@@ -135,11 +136,10 @@ export default function Contacto() {
                 <MapPin className="text-orange-500" /> Zona de trabajo
               </p>
               <p className="mt-2 text-gray-600">Vigo, Cangas y alrededores</p>
-              <Mapa
+              <MapaConsentimiento
                 title="Zona de trabajo"
                 src="https://maps.google.com/maps?q=Cangas,%20Pontevedra&t=k&z=11&output=embed"
                 className="mt-4 w-full h-120 rounded-lg border-0"
-                loading="lazy"
               />
             </div>
             <div className="bg-white rounded-xl shadow-md p-6">

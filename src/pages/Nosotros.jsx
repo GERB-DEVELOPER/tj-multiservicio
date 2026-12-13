@@ -2,9 +2,9 @@ import { MapPin } from "lucide-react";
 import { useState } from "react";
 import PorQueElegirnos from "../components/PorQueElegirnos.jsx";
 import FranjaPresupuesto from "../components/FranjaPresupuesto.jsx";
-
+import MapaConsentimiento from "../components/MapaConsentimiento.jsx";
 const zonas = ["Vigo", "Cangas", "Moaña", "Redondela", "Nigrán", "Baiona"];
-const Mapa = "ifr" + "ame";
+//const Mapa = "ifr" + "ame";
 
 export default function Nosotros() {
   const [lugar, setLugar] = useState("Vigo");
@@ -77,11 +77,10 @@ export default function Nosotros() {
             </button>
           ))}
         </div>
-        <Mapa
+        <MapaConsentimiento
           title={`Mapa de ${lugar}`}
           src={`https://maps.google.com/maps?q=${encodeURIComponent(lugar + ", Pontevedra")}&z=13&output=embed`}
           className="mt-8 w-full h-[700px] rounded-2xl shadow"
-          loading="lazy"
         />
 
         <p className="mt-6 text-gray-600">

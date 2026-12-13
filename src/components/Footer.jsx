@@ -3,9 +3,9 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { FaInstagram, FaTiktok, FaFacebook } from "react-icons/fa";
 import { contacto } from "../data/contacto.js";
 import { servicios } from "../data/servicios.js";
-
+import MapaConsentimiento from "./MapaConsentimiento.jsx";
 const Imagen = "img";
-const Mapa = "ifr" + "ame";
+//const Mapa = "ifr" + "ame";
 const red = "flex items-center gap-3 text-lg hover:text-orange-400 transition";
 const circulo =
   "w-11 h-11 rounded-full bg-white/10 flex items-center justify-center";
@@ -118,21 +118,34 @@ export default function Footer() {
           <h3 className="text-xl font-bold text-orange-400 mb-4">
             Dónde trabajamos
           </h3>
-          <Mapa
+          <MapaConsentimiento
             title="Mapa Cangas"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56329.56885230765!2d-8.719627356537744!3d42.28347976457508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2f6102c998cc65%3A0x599f363c2ec4e542!2sCangas%2C%20Pontevedra%2C%20Espa%C3%B1a!5e1!3m2!1ses!2spe!4v1797114739942!5m2!1ses!2spe"
             className="block w-full h-72 lg:h-120 rounded-xl border-0"
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
       </div>
-
       <div className="border-t-2 border-orange-500">
-        <p className="w-full px-6 md:px-16 py-5 text-center text-blue-200">
-          © 2026 TJ Multiservicio. Todos los derechos reservados.
-        </p>
+        <div className="w-full px-6 md:px-16 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-blue-200 text-sm">
+          <p>© 2026 TJ Multiservicio. Todos los derechos reservados.</p>
+          <div className="flex flex-wrap justify-center gap-4">
+            <NavLink
+              to="/aviso-legal"
+              className="hover:text-orange-400 transition"
+            >
+              Aviso legal
+            </NavLink>
+            <NavLink
+              to="/privacidad"
+              className="hover:text-orange-400 transition"
+            >
+              Privacidad
+            </NavLink>
+            <NavLink to="/cookies" className="hover:text-orange-400 transition">
+              Cookies
+            </NavLink>
+          </div>
+        </div>
       </div>
     </footer>
   );
