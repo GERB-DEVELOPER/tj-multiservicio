@@ -20,7 +20,7 @@ const videos = [
   {
     archivo: "video3.mp4",
     titulo: "Tejado terminado",
-    
+
     texto: "Resultado final del tejado con tejas limpias y revisadas.",
   },
   {
@@ -134,6 +134,7 @@ export default function Trabajos() {
               className="bg-gray-50 rounded-xl shadow-md overflow-hidden"
             >
               <Clip
+                muted
                 src={`videos/${v.archivo}`}
                 controls
                 className="w-full h-96 bg-black object-cover"
