@@ -135,6 +135,9 @@ export default function Trabajos() {
             >
               <Clip
                 muted
+                autoPlay
+                loop
+                playsInline
                 src={`videos/${v.archivo}`}
                 controls
                 className="w-full h-96 bg-black object-cover"
