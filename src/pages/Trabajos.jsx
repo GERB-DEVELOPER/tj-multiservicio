@@ -135,11 +135,10 @@ export default function Trabajos() {
             >
               <Clip
                 muted
-                autoPlay
-                loop
                 playsInline
-                src={`videos/${v.archivo}`}
                 controls
+                preload="metadata"
+                src={`videos/${v.archivo}`}
                 className="w-full h-96 bg-black object-cover"
               />
               <div className="p-4">
