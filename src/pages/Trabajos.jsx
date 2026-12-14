@@ -138,6 +138,7 @@ export default function Trabajos() {
                 playsInline
                 controls
                 preload="metadata"
+                onEnded={(e) => (e.target.currentTime = 0)}
                 src={`videos/${v.archivo}`}
                 className="w-full h-96 bg-black object-cover"
               />
